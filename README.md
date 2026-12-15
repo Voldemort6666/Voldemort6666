@@ -14,7 +14,7 @@
 
 ## About Me
 
-I'm pursuing a BS in Computer Science, and I learn best by building. My focus is on developing practical applications and understanding how they work.
+I'm pursuing BS in Computer Science, and I learn best by building. My focus is on developing practical applications and understanding how they work.
 
 - **Interests:** Software, Android, and web development
 - **Exploring:** Cybersecurity and ethical hacking
